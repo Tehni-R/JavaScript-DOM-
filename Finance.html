@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./Finance.js"></script>
+</head>
+<body>
+    <h2>Finance App</h2>
+    <input type="text" id="Discription" placeholder="Enter income/expense Discription">
+<input type="number" id="Amount" placeholder="Enter any Amount">
+<br><br>
+<button onclick="addTransaction('income')">Add Income</button>
+<button onclick="addTransaction('expense')">Add Expense</button>
+<br><br>
+
+<table id="table" border="1">
+<tr>
+    <th>Discription</th>
+    <th>Amount</th>
+    <th>Type</th>
+</tr>
+<tr id="total">
+    <td colspan="2">Total</td>
+    <td id="totalCell">0</td>
+</tr>
+
+
+</table>
+</body>
+</html>
